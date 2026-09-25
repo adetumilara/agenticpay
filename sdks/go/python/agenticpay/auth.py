@@ -5,6 +5,8 @@ from __future__ import annotations
 from typing import Callable, Dict, Optional, Union
 
 
+import utils.transport
+import utils.session
 class AuthProvider:
     """Protocol-like class for token providers.
 
